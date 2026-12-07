@@ -122,7 +122,7 @@ export function AppLayout() {
           <a href="https://falcon-fpl.com/terms" target="_blank" rel="noopener noreferrer">Allocation Terms</a>
           <span aria-hidden> · </span>
           <a href="https://falcon-fpl.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
-          <p>Test tokens only, no cash value. © 2026 BEARTEC LTD.</p>
+          <p>Test tokens only, no cash value. © 2026 Scott Thomas Reynolds.</p>
         </footer>
       )}
     </div>
